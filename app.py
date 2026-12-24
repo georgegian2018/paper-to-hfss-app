@@ -22,10 +22,10 @@ with st.sidebar:
         help="Add GEMINI_API_KEY to Streamlit Secrets so you don't have to paste it every time.",
     )
     model_name = st.selectbox(
-        "Model",
-        ["gemini-2.5-flash", "gemini-2.5-pro"],
-        index=0,
-    )
+    "Model (Free Tier)",
+    ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-helium"],
+    index=0,
+)
     freq_override = st.text_input(
         "Target Frequency / Sweep (optional)",
         placeholder="e.g., 26 GHz setup, 15-30 GHz sweep",
